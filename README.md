@@ -28,17 +28,13 @@ Personal OS brings tasks, goals, calendar planning, projects, habits, notes, fla
 - Vanilla JavaScript, HTML, and CSS
 - Pytest
 
-## Screenshots
-
-Add genuine screenshots from your running application to `screenshots/` and reference them here. Do not include screenshots containing personal tasks, private notes, email addresses, access tokens, or other sensitive information.
-
-Suggested screenshots:
-
+## Screenshots:
 1. Dashboard
+<img width="1366" height="1421" alt="image" src="https://github.com/user-attachments/assets/e30e0a9f-e462-4948-b8d2-bb63d089bd00" />
 2. Calendar / weekly planner
-3. Goals and projects
-4. Flashcards / knowledge graph
-5. Integrations settings with credentials hidden
+<img width="1366" height="912" alt="image" src="https://github.com/user-attachments/assets/cf9f25a1-d745-4627-b458-a4615efcc428" />
+3. Flashcards / knowledge graph
+<img width="1366" height="1136" alt="image" src="https://github.com/user-attachments/assets/8526471c-66e3-41a3-ae20-7e2b9d6d26c5" />
 
 ## Run locally
 
